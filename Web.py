@@ -25,4 +25,3 @@ st.text_input(label = "enter a todo: ",
               placeholder="Add a new ToDo",
               on_change = add_todo,key = "new_todo" )
 
-st.session_state
